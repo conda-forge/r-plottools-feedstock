@@ -3,7 +3,7 @@
 
 package:
   name: r-plottools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1e66fd28f79b966751aa241e98a1a7eb4ebb1ade417f86eac14d79402b1fe58c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
